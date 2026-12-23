@@ -8,5 +8,9 @@
   },
   // Keep the workers.dev address on; no per-version preview addresses.
   "workers_dev": true,
-  "preview_urls": false
+  "preview_urls": false,
+  // Public address. The workers.dev link keeps working too.
+  "routes": [
+    { "pattern": "preformsealants.blackcloudworks.com", "custom_domain": true }
+  ]
 }
