@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers config. Serves the static build (run `npm run build` first).
+  "name": "preformsealants",
+  "compatibility_date": "2026-11-13",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  // Keep the workers.dev address on; no per-version preview addresses.
+  "workers_dev": true,
+  "preview_urls": false
+}
